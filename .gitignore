@@ -1,0 +1,24 @@
+# Terraform working data and state
+.terraform/
+.tf-artifacts/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Saved Terraform plans
+tfplan
+tfplan-*
+*.tfplan
+
+# Local Terraform inputs and environment files
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+!*.example.tfvars.json
+*.env
+.env.*
+!.env.example
+
+# Local credentials
+.secrets/
+.pgpass
